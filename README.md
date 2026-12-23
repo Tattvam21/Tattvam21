@@ -48,6 +48,4 @@ I'm a final-year Computer Engineering student, and I spent April to November 202
 | **Backend** | Python, FastAPI, PostgreSQL, SQL, Docker, pytest |
 | **Web** | JavaScript, React, Next.js |
 
-I also led AI/ML sessions as AIML Tech Head of my college's Google Developer Group.
-
 <sub>All the pixel art here is drawn in code. <a href="https://tattvam21.github.io">Fall through the whole world here.</a></sub>
